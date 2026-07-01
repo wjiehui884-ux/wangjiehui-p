@@ -1,0 +1,22 @@
+.text-type {
+  display: inline-block;
+  white-space: pre-wrap;
+}
+
+.text-type__cursor {
+  display: inline-block;
+  margin-left: 0.18em;
+  animation: text-cursor-blink 0.72s ease-in-out infinite;
+}
+
+@keyframes text-cursor-blink {
+  0%,
+  48% {
+    opacity: 1;
+  }
+
+  52%,
+  100% {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,23 @@
+.scroll-stack {
+  position: relative;
+  width: 100%;
+}
+
+.scroll-stack-inner {
+  padding: 6vh 0 70vh;
+}
+
+.scroll-stack-card {
+  position: relative;
+  width: 100%;
+  transform-origin: top center;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  will-change: transform, filter;
+  perspective: 1000px;
+}
+
+.scroll-stack-end {
+  width: 100%;
+  height: 40vh;
+}
